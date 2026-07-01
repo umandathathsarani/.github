@@ -1,6 +1,6 @@
 # Default Community Health Files
 
-This repository contains default community health files for my GitHub organization or personal account.
+This repository contains default community health files for M. Binuri Umanda Thathsarani's GitHub account.
 
 These files act as defaults for all other repositories owned by this account.
 

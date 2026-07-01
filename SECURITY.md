@@ -14,5 +14,5 @@ currently being supported with security updates.
 
 Please do not report security vulnerabilities through public GitHub issues.
 
-Instead, please report them to me directly by emailing **[your-email@example.com]**. 
+Instead, please report them to me directly by emailing **umathathsarani@gmail.com**. 
 I will aim to respond as quickly as possible and will keep you informed of our progress towards a fix and announcement.
